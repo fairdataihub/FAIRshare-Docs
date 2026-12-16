@@ -1,5 +1,4 @@
-const lightCodeTheme = require('prism-react-renderer/themes/github');
-const darkCodeTheme = require('prism-react-renderer/themes/dracula');
+const { themes } = require('prism-react-renderer');
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -8,7 +7,11 @@ const config = {
   url: 'https://docs.fairshareapp.io',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
   favicon: 'img/favicon.ico',
   organizationName: 'fairdataihub',
   projectName: 'FAIRshare-Docs',
@@ -123,18 +126,17 @@ const config = {
       },
       announcementBar: {
         id: 'announcement-bar',
-        // eslint-disable-next-line max-len
+
         content: `⭐️ <strong> If you like FAIRshare, give it a star on <a target="_blank" rel="noopener noreferrer" href="https://github.com/fairdataihub/FAIRshare">Github</a> and follow us on <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/fairdataihub">Twitter</a>. </strong>`,
         backgroundColor: '#eff6ff',
         textColor: '#0f172a',
         isCloseable: true,
       },
       prism: {
-        theme: lightCodeTheme,
-        darkTheme: darkCodeTheme,
+        theme: themes.github,
+        darkTheme: themes.dracula,
       },
       image:
-        // eslint-disable-next-line max-len
         'https://kalai.fairdataihub.org/api/generate?app=fairshare&title=FAIRshare&org=fairdataihub&description=Your%20one-stop%20tool%20for%20making%20biomedical%20research%20data%20and%20software%20FAIR',
       metadata: [
         {
@@ -144,7 +146,7 @@ const config = {
         },
         {
           name: 'description',
-          // eslint-disable-next-line max-len
+
           content: `FAIRshare is a cross-platform desktop software that allows researchers to easily organize and share their COVID-19 related genomics, immunology, and other general research data according to applicable FAIR guidelines.`,
         },
         {

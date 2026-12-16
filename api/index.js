@@ -51,12 +51,11 @@ async function addItem(type, category, action, feedbackText = '') {
         },
       },
     });
-    // eslint-disable-next-line no-console
+
     console.log(response);
-    // eslint-disable-next-line no-console
+
     console.log('Success! Entry added.');
   } catch (error) {
-    // eslint-disable-next-line no-console
     console.error(error.body);
   }
 }
@@ -64,7 +63,6 @@ async function addItem(type, category, action, feedbackText = '') {
 app.post('/api/feedback', async (req, res) => {
   const { body } = req;
 
-  // eslint-disable-next-line no-console
   console.log(`Feedback received: ${JSON.stringify(body)}`);
 
   res.setHeader('Content-Type', 'text/html');
@@ -79,7 +77,6 @@ app.post('/api/feedback', async (req, res) => {
   } else {
     const { type, category, action, feedbackText } = body;
 
-    // eslint-disable-next-line no-console
     console.log(`Feedback submitted for Category '${category}' with Action '${action}' `);
 
     await addItem(type, category, action, feedbackText);

@@ -1,5 +1,3 @@
-/* eslint-disable react/no-array-index-key */
-/* eslint-disable react/jsx-props-no-spreading */
 import React from 'react';
 import clsx from 'clsx';
 import Lottie from 'react-lottie';

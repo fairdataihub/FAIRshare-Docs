@@ -31,4 +31,5 @@ Please feel free to contact us if you have any questions or complaints about Fai
 **Email**: info@fairdataihub.org
 
 import PageFeedback from '@site/src/components/PageFeedback';
+
 <PageFeedback />

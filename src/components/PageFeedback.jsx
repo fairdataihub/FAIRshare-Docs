@@ -29,7 +29,6 @@ function AskFeedback({ setShowSuccess, setReaction, setShowTextFeedback }) {
   };
 
   const sendReactionFeedback = (action) => {
-    // eslint-disable-next-line no-console
     console.log(`Send feedback - Title: ${document.title} | Reaction: ${action}`, action);
 
     setReaction(action);
@@ -50,14 +49,11 @@ function AskFeedback({ setShowSuccess, setReaction, setShowTextFeedback }) {
         const res = await response.json();
 
         if (res.success) {
-          // eslint-disable-next-line no-console
           console.log(`Feedback sent successfully. Response : ${res.message}`);
         } else {
-          // eslint-disable-next-line no-console
           console.log('There was an error with sending the feedback');
         }
       } else {
-        // eslint-disable-next-line no-console
         console.log('There was an error with sending the feedback');
       }
     });
@@ -152,7 +148,6 @@ function PageFeedback() {
   };
 
   const sendTextFeedback = () => {
-    // eslint-disable-next-line no-console
     console.log(`Send feedback - Title: ${document.title} | Reaction: ${reaction}`, feedbackText);
 
     const windowTitle = document.title;
@@ -176,14 +171,11 @@ function PageFeedback() {
         const res = await response.json();
 
         if (res.success) {
-          // eslint-disable-next-line no-console
           console.log(`Feedback sent successfully. Message: ${res.message}`);
         } else {
-          // eslint-disable-next-line no-console
           console.log('There was an error with sending the feedback');
         }
       } else {
-        // eslint-disable-next-line no-console
         console.log('There was an error with sending the feedback');
       }
     });

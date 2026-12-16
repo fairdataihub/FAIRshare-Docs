@@ -1,8 +1,8 @@
 name: Mark stale issues and pull requests
 
+# Automatic triggers are disabled. Run it manually from the Actions tab if needed.
 on:
-  schedule:
-    - cron: '32 19 * * *'
+  workflow_dispatch:
 
 jobs:
   stale:

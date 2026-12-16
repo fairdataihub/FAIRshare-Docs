@@ -1,7 +1,4 @@
-/* eslint-disable max-len */
-/* eslint-disable react/jsx-no-comment-textnodes */
 import React from 'react';
-// eslint-disable-next-line import/no-unresolved
 import Link from '@docusaurus/Link';
 
 export function ExternalLinkSVG() {
@@ -11,12 +8,10 @@ export function ExternalLinkSVG() {
       height="13.5"
       aria-hidden="true"
       viewBox="0 0 24 24"
-      // eslint-disable-next-line max-len
       className="iconExternalLink_node_modules-@docusaurus-theme-classic-lib-next-theme-IconExternalLink-styles-module"
     >
       <path
         fill="currentColor"
-        // eslint-disable-next-line max-len
         d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"
       />
     </svg>
@@ -447,7 +442,7 @@ export default function FooterWrapper() {
 
           <hr className=" m-0 h-[1px] border-none border-gray-200 bg-gray-200 text-gray-200" />
 
-          <div className="mt-3 flex h-full flex-col items-center justify-center space-y-4 space-x-0 divide-x-2 divide-none divide-gray-200 py-5 md:flex-row md:space-y-0 md:space-x-4 md:divide-solid">
+          <div className="mt-3 flex h-full flex-col items-center justify-center space-y-4 space-x-0 py-5 md:flex-row md:space-y-0 md:space-x-4">
             <div className="text-center ">
               <p className="m-0">© {new Date().getFullYear()} FAIR Data Innovations Hub.</p>
               <p className="m-0">All rights reserved.</p>

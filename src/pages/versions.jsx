@@ -1,4 +1,3 @@
-/* eslint-disable import/no-unresolved */
 import React from 'react';
 import Link from '@docusaurus/Link';
 import { useVersions, useLatestVersion } from '@docusaurus/plugin-content-docs/client';
@@ -26,12 +25,10 @@ export default function Version() {
       <Head>
         <meta
           property="og:image"
-          // eslint-disable-next-line max-len
           content="https://kalai.fairdataihub.org/api/generate?app=fairshare&title=Documentation%20versions&description=Match%20every%20docs%20version%20to%20an%20app%20version&org=fairdataihub"
         />
         <meta
           property="twitter:image"
-          // eslint-disable-next-line max-len
           content="https://kalai.fairdataihub.org/api/generate?app=fairshare&title=Documentation%20versions&description=Match%20every%20docs%20version%20to%20an%20app%20version&org=fairdataihub"
         />
       </Head>
@@ -164,7 +161,6 @@ export default function Version() {
                     <span>{version.docsVersion}</span>
 
                     <Link
-                      // eslint-disable-next-line max-len
                       to={`https://github.com/fairdataihub/FAIRshare-Docs/releases/tag/v${version.docsVersion}`}
                       className="flex items-center text-slate-700"
                     >
@@ -177,7 +173,6 @@ export default function Version() {
                       <span>{version.appVersion}</span>
 
                       <Link
-                        // eslint-disable-next-line max-len
                         to={`https://github.com/fairdataihub/FAIRshare/releases/tag/v${version.appVersion}`}
                         className="flex items-center text-slate-700"
                       >

@@ -1,11 +1,11 @@
-/* eslint-disable import/no-unresolved */
-/* eslint-disable react/jsx-props-no-spreading */
 /* eslint-disable react/prop-types */
 import React from 'react';
-import { useVersions, useActiveDocContext } from '@docusaurus/plugin-content-docs/client';
-// eslint-disable-next-line import/no-extraneous-dependencies
-import { useDocsPreferredVersion } from '@docusaurus/theme-common';
-import { useDocsVersionCandidates } from '@docusaurus/theme-common/internal';
+import {
+  useVersions,
+  useActiveDocContext,
+  useDocsPreferredVersion,
+  useDocsVersionCandidates,
+} from '@docusaurus/plugin-content-docs/client';
 import { translate } from '@docusaurus/Translate';
 import DefaultNavbarItem from '@theme/NavbarItem/DefaultNavbarItem';
 import DropdownNavbarItem from '@theme/NavbarItem/DropdownNavbarItem';

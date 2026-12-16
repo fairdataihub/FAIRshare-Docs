@@ -2,7 +2,7 @@
 
   <img src="static/img/logo.svg" alt="logo" width="200" height="auto" />
   <h1>FAIRshare Documentation</h1>
-  
+
   <p>
     A comprehensive documentation of the FAIRshare project!
   </p>
@@ -36,7 +36,7 @@
     <img src="https://api.checklyhq.com/v1/badges/checks/2c8f5695-1596-4ad6-b1ae-a30c42ccec9b?style=flat&theme=default&responseTime=true" alt="checkly response time" />
   </a>
 </p>
-   
+
 <h4>
     <a href="https://docs.fairshareapp.io/docs/intro">What is FAIRshare?</a>
   <span> · </span>
@@ -109,10 +109,10 @@ To run this project, you will need to add the following environment variables to
 
 ### :bangbang: Prerequisites
 
-This project uses Yarn as package manager
+This project requires Node.js 26 and uses pnpm as package manager
 
 ```bash
-npm install --global yarn
+npm install --global pnpm
 ```
 
 ### :running: Run Locally
@@ -132,13 +132,13 @@ cd FAIRshare-Docs
 Install dependencies
 
 ```bash
-yarn install
+pnpm install
 ```
 
 Start the server
 
 ```bash
-yarn start
+pnpm start
 ```
 
 ### :stopwatch: Versioning
@@ -154,7 +154,7 @@ Only do these steps after all changes to the documentation for the specific vers
 3. Update the `version` key in package.json for this repository.
 
 ```bash
-yarn run docusaurus docs:version 5.3.0
+pnpm docusaurus docs:version 5.3.0
 ```
 
 This will freeze the current version of the documentation. The files under the current `docs` directory will be considered to be `Upcoming 🚧` version.
@@ -164,8 +164,8 @@ This will freeze the current version of the documentation. The files under the c
 Use this step to build a local production version of the site. Use `serve` to preview the local build.
 
 ```bash
-yarn build
-yarn serve
+pnpm build
+pnpm serve
 ```
 
 ### :triangular_flag_on_post: Deployment

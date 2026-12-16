@@ -1,8 +1,8 @@
 name: Release on Zenodo
 
+# Automatic triggers are disabled. Run it manually from the Actions tab if needed.
 on:
-  release:
-    types: [published]
+  workflow_dispatch:
 
 jobs:
   upload-to-zenodo:
@@ -13,7 +13,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: 16
+          node-version: 26
 
       - name: Upload to Zenodo
         id: release

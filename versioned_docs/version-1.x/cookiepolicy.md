@@ -19,5 +19,7 @@ Please feel free to contact us if you have any questions or complaints about Fai
 **Address**: 11107 Roselle St. Ste #211 San Diego, CA 92121
 **Contact form**: https://fairdataihub.org/contact-us
 **Email**: info@fairdataihub.org
+
 import PageFeedback from '@site/src/components/PageFeedback';
+
 <PageFeedback />
